@@ -175,35 +175,48 @@
 		"sounds": [
 			{
 				"name": "music/menu/beginning",
-				"stream": true
+				"stream": true,
+				"weight": 10
 			},
 			{
 				"name": "music/menu/beginning_2",
-				"stream": true
+				"stream": true,
+				"weight": 10
 			},
 			{
 				"name": "music/menu/floating_trees",
-				"stream": true
+				"stream": true,
+				"weight": 10
 			},
 			{
 				"name": "music/menu/moog_city_2",
-				"stream": true
+				"stream": true,
+				"weight": 10
 			},
 			{
 				"name": "music/menu/mutation",
-				"stream": true
+				"stream": true,
+				"weight": 10
 			},
 			{
 				"name": "music/menu/door",
-				"stream": true
+				"stream": true,
+				"weight": 10
 			},
 			{
 				"name": "music/menu/droopy_likes_ricochet",
-				"stream": true
+				"stream": true,
+				"weight": 10
 			},
 			{
 				"name": "music/menu/droopy_likes_your_face",
-				"stream": true
+				"stream": true,
+				"weight": 10
+			},
+			{
+				"name": "music/menu/once_upon_a_time",
+				"stream": true,
+				"weight": 5
 			}
 		]
 	},

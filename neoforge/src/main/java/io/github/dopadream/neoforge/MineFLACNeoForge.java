@@ -16,7 +16,7 @@ public final class MineFLACNeoForge {
         SnowyBiomeModifier.BIOME_MODIFIERS.register(modBus);
         CaveBiomeModifier.BIOME_MODIFIERS.register(modBus);
 
-        if (FMLEnvironment.dist == Dist.CLIENT) {
+        if (FMLEnvironment.getDist() == Dist.CLIENT) {
             MineFLACClient.init();
         }
     }
