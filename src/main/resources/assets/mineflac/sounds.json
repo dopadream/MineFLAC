@@ -156,22 +156,9 @@
 				"name": "minecraft:music/game/rain/one_last_game",
 				"stream": true,
 				"weight": 5
-			}
-		]
-	},
-	"music.overworld.rainy_night": {
-		"sounds": [
-			{
-				"name": "mineflac:music.overworld.night",
-				"type": "event"
 			},
 			{
-				"name": "minecraft:music/game/rain_night/diskdance",
-				"stream": true,
-				"weight": 5
-			},
-			{
-				"name": "minecraft:music/game/rain_night/swarms",
+				"name": "minecraft:music/game/rain/swarms",
 				"stream": true,
 				"weight": 5
 			}

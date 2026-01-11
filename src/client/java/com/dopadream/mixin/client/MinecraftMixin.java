@@ -47,11 +47,7 @@ public class MinecraftMixin {
 
         // Nighttime music check
         if (level.getSkyDarken() >= 5 && !isInCave) {
-            if (precipitation == Biome.Precipitation.RAIN) {
-                if (level.isRaining()) {
-                    cir.setReturnValue(SoundRegistry.RAINY_NIGHT_MUSIC.select(creativeMode, underWater).orElse(null));
-                }
-            } else {
+            if (precipitation != Biome.Precipitation.RAIN || !level.isRaining()) {
                 cir.setReturnValue(SoundRegistry.NIGHT_MUSIC.select(creativeMode, underWater).orElse(null));
             }
         }
