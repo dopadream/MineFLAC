@@ -10,27 +10,27 @@
 				"stream": true
 			},
 			{
-				"name": "minecraft:music/game/snow/excuse",
+				"name": "minecraft:music/game/snowy/excuse",
 				"stream": true,
 				"weight": 3
 			},
 			{
-				"name": "minecraft:music/game/snow/drunken_carboni",
+				"name": "minecraft:music/game/snowy/drunken_carboni",
 				"stream": true,
 				"weight": 3
 			},
 			{
-				"name": "minecraft:music/game/snow/flake",
+				"name": "minecraft:music/game/snowy/flake",
 				"stream": true,
 				"weight": 3
 			},
 			{
-				"name": "minecraft:music/game/snow/ki",
+				"name": "minecraft:music/game/snowy/ki",
 				"stream": true,
 				"weight": 3
 			},	
 			{
-				"name": "minecraft:music/game/snow/kyoto",
+				"name": "minecraft:music/game/snowy/kyoto",
 				"stream": true,
 				"weight": 3
 			},
@@ -148,17 +148,17 @@
 				"type": "event"
 			},
 			{
-				"name": "minecraft:music/game/rain/lost_cousins",
+				"name": "minecraft:music/game/rainy/lost_cousins",
 				"stream": true,
 				"weight": 5
 			},
 			{
-				"name": "minecraft:music/game/rain/one_last_game",
+				"name": "minecraft:music/game/rainy/one_last_game",
 				"stream": true,
 				"weight": 5
 			},
 			{
-				"name": "minecraft:music/game/rain/swarms",
+				"name": "minecraft:music/game/rainy/swarms",
 				"stream": true,
 				"weight": 5
 			}
