@@ -8,6 +8,7 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.sounds.Music;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.Biomes;
 import org.jetbrains.annotations.Nullable;
@@ -41,19 +42,20 @@ public class MinecraftMixin {
         // Cave music check
         if (isInCave
                 && !biome.is(Biomes.LUSH_CAVES)
-                && !biome.is(Biomes.DEEP_DARK)) {
+                && !biome.is(Biomes.DEEP_DARK)
+                && level.dimension() == Level.OVERWORLD) {
             cir.setReturnValue(SoundRegistry.CAVES_MUSIC.select(creativeMode, underWater).orElse(null));
         }
 
         // Nighttime music check
-        if (level.getSkyDarken() >= 5 && !isInCave) {
+        if (level.getSkyDarken() >= 5 && !isInCave && level.dimension() == Level.OVERWORLD) {
             if (precipitation != Biome.Precipitation.RAIN || !level.isRaining()) {
                 cir.setReturnValue(SoundRegistry.NIGHT_MUSIC.select(creativeMode, underWater).orElse(null));
             }
         }
 
         // Rain music check
-        if (level.isRaining() && precipitation == Biome.Precipitation.RAIN && !isInCave) {
+        if (level.isRaining() && precipitation == Biome.Precipitation.RAIN && !isInCave && level.dimension() == Level.OVERWORLD) {
             cir.setReturnValue(SoundRegistry.RAINY_MUSIC.select(creativeMode, underWater).orElse(null));
         }
 
